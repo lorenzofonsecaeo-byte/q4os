@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos 32-Bit - Q4OS 32-Bit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+	<meta name="theme-color" content="#1d4ed8">
+	<link rel="shortcut icon" href="imagens/icone-192.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h1>Jogos no Q4OS 32-Bit</h1>
+        <p>Diversão garantida com jogos leves e clássicos que rodam sem placa de vídeo dedicada</p>
+    </header>
+
+    <nav>
+        <a href="index.html">O Sistema</a>
+        <a href="programas.html">Programas e Arte</a>
+        <a href="jogos.html" class="ativo">Jogos 32-Bit</a>
+        <a href="desenvolvimento.html">Programação</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Jogar em Hardware Modesto é Possível!</h2>
+            <p>Um computador 32-bit com Q4OS não serve apenas para trabalhar e estudar. Graças aos repositórios do <strong>Debian</strong>, você tem acesso a dezenas de jogos gratuitos, leves e divertidos que rodam diretamente no processador, sem exigir placas gráficas modernas.</p>
+
+		<figure class="foto-legenda">
+			<img src="imagens/kbounce.png" alt="Partida de KBounce rodando no Q4OS 32-bit">
+			<figcaption>KBounce: jogo de arcade pré-instalado no Q4OS Trinity.</figcaption>
+		</figure>
+
+            
+            <h2>Jogos que Já Vêm Instalados no Q4OS</h2>
+				<p>Assim que você termina de instalar o Q4OS com o ambiente Trinity, não precisa baixar nada para começar a se divertir. No menu <strong>Jogos</strong> do sistema, já vêm incluídos clássicos leves divididos por categoria:</p>
+
+				<ul>
+					<li><strong>Arcade — KBounce:</strong> Jogo clássico de raciocínio e reflexo onde você constrói paredes para prender bolas quicando e conquistar espaço na tela.</li>
+					<li><strong>Jogos de Cartas — Paciência AisleRiot:</strong> Coletânea completa com dezenas de variações de paciência (Klondike, FreeCell, Spider e muito mais) em uma janela super leve.</li>
+					<li><strong>Logic Games — KMinas:</strong> A versão clássica e rápida do famoso Campo Minado, perfeita para treinar a lógica sem consumir memória.</li>
+				</ul>
+
+            <h2>Clássicos Recomendados para o Q4OS</h2>
+            <p>Confira alguns dos melhores títulos leves que você pode instalar facilmente pelo gerenciador de pacotes:</p>
+
+			<div class="tabela-responsiva">
+				<table>
+					<caption>Catálogo de Jogos Leves 32-Bit</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Jogo</th>
+                        <th scope="col">Gênero</th>
+                        <th scope="col">Estilo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>SuperTux</strong></td>
+                        <td>Plataforma 2D</td>
+                        <td>Inspirado nos clássicos jogos do Mario</td>
+                    </tr>
+                    <tr>
+						<td><strong>SuperTuxKart</strong></td>
+						<td>Corrida 3D</td>
+						<td>Corrida arcade divertida com mascotes Linux</td>
+					</tr>
+					<tr>
+						<td><strong>OpenTTD</strong></td>
+						<td>Estratégia / Simulação</td>
+						<td>Gerenciamento de empresas de transporte</td>
+					</tr>
+					<tr>
+						<td><strong>Frozen Bubble</strong></td>
+						<td>Puzzle / Quebra-cabeça</td>
+						<td>Clássico jogo de combinar bolhas coloridas</td>
+					</tr>
+					<tr>
+						<td><strong>Extreme Tux Racer</strong></td>
+						<td>Esporte / Corrida</td>
+						<td>Descida rápida em montanhas de neve</td>
+					</tr>
+					</tbody>
+				</table>
+			</div>
+			
+			<h2>Dicas para Melhor Desempenho nos Jogos</h2>
+			<p>Para extrair o máximo de quadros por segundo (FPS) no seu Q4OS 32-bit, vale seguir algumas boas práticas simples antes de abrir um jogo:</p>
+
+			<ul>
+				<li><strong>Feche o navegador web:</strong> Navegadores consomem bastante RAM; fechá-los libera memória total para o jogo.</li>
+				<li><strong>Use o modo tela cheia (Fullscreen):</strong> Rodar jogos como o <em>KBounce</em> ou <em>SuperTux</em> em tela cheia reduz o trabalho da placa gráfica com a área de trabalho.</li>
+				<li><strong>Mantenha os pacotes gráficos atualizados:</strong> Os drivers de vídeo livres (Mesa) do Debian garantem suporte direto ao OpenGL para jogos 2D e 3D leves.</li>
+			</ul>
+
+            <aside>
+                <h3>Como Instalar Jogos no Q4OS</h3>
+                <p>Você pode baixar todos esses títulos de forma segura e gratuita pelo sistema:</p>
+                <ul>
+                    <li><strong>Synaptic:</strong> Busque pelo nome do jogo e marque para instalar</li>
+                    <li><strong>Terminal (APT):</strong> Use o comando <code>sudo apt install supertux</code></li>
+                    <li><strong>Emuladores Leves:</strong> Suporte excelente a consoles clássicos 8 e 16-bit</li>
+                    <li><strong>Jogos Web:</strong> Clássicos em HTML5 leves direto no navegador</li>
+                </ul>
+            </aside>
+        </article>
+    </main>
+
+    <footer>
+		Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)
+	</footer>
+	
+	<script>
+		if ('serviceWorker' in navigator) {
+			navigator.serviceWorker.register('sw.js');
+		}
+	</script>
+</body>
+</html>
