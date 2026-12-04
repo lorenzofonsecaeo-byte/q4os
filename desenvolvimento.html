@@ -13,6 +13,7 @@
     <header>
         <h1>Programação no Q4OS</h1>
         <p>Como transformar um computador 32-bit em uma estação leve de desenvolvimento</p>
+        <button id="btn-tema" onclick="mudarTema()">🌙 Ativar Modo Escuro</button>
     </header>
 
     <nav>
@@ -80,10 +81,26 @@
 			<p>Como o Q4OS é baseado no Debian estável, você pode gerenciar todo o sistema e instalar ferramentas de programação usando comandos simples no terminal <strong>Konsole</strong>:</p>
 
 			<ul>
-				<li><code>sudo apt update</code> — Atualiza a lista de pacotes disponíveis nos repositórios.</li>
-				<li><code>sudo apt upgrade</code> — Instala as atualizações de segurança e melhorias do sistema.</li>
-				<li><code>sudo apt install geany</code> — Instala o editor Geany diretamente pelo terminal.</li>
-				<li><code>free -h</code> — Mostra quanta memória RAM livre e em uso o Q4OS está consumindo no momento.</li>
+				<li>
+					<code>sudo apt update</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt update', this)">Copiar</button>
+					— Atualiza a lista de pacotes disponíveis nos repositórios.
+				</li>
+				<li>
+					<code>sudo apt upgrade</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt upgrade', this)">Copiar</button>
+					— Instala as atualizações de segurança e melhorias do sistema.
+				</li>
+				<li>
+					<code>sudo apt install geany</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt install geany', this)">Copiar</button>
+					— Instala o editor Geany diretamente pelo terminal.
+				</li>
+				<li>
+					<code>free -h</code> 
+					<button class="btn-copiar" onclick="copiarComando('free -h', this)">Copiar</button>
+					— Mostra quanta memória RAM livre e em uso o Q4OS está consumindo no momento.
+				</li>
 			</ul>
 		
             <aside>
@@ -100,7 +117,8 @@
     </main>
 
     <footer>
-		Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)
+		<p>Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)</p>
+		<p id="info-visita"></p>
 	</footer>
 	
 	<script>
@@ -108,5 +126,6 @@
 			navigator.serviceWorker.register('sw.js');
 		}
 	</script>
+	<script src="script.js"></script>
 </body>
 </html>

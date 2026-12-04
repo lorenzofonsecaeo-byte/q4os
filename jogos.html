@@ -13,6 +13,7 @@
     <header>
         <h1>Jogos no Q4OS 32-Bit</h1>
         <p>Diversão garantida com jogos leves e clássicos que rodam sem placa de vídeo dedicada</p>
+        <button id="btn-tema" onclick="mudarTema()">🌙 Ativar Modo Escuro</button>
     </header>
 
     <nav>
@@ -44,6 +45,10 @@
 
             <h2>Clássicos Recomendados para o Q4OS</h2>
             <p>Confira alguns dos melhores títulos leves que você pode instalar facilmente pelo gerenciador de pacotes:</p>
+
+			<div class="barra-busca">
+				<input type="text" id="busca-jogos" onkeyup="filtrarJogos()" placeholder="🔍 Filtrar jogos por nome, gênero ou estilo...">
+			</div>
 
 			<div class="tabela-responsiva">
 				<table>
@@ -108,7 +113,8 @@
     </main>
 
     <footer>
-		Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)
+		<p>Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)</p>
+		<p id="info-visita"></p>
 	</footer>
 	
 	<script>
@@ -116,5 +122,6 @@
 			navigator.serviceWorker.register('sw.js');
 		}
 	</script>
+	<script src="script.js"></script>
 </body>
 </html>

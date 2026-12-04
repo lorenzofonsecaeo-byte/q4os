@@ -13,6 +13,7 @@
     <header>
         <h1>Programas e Arte</h1>
         <p>Ferramentas leves de pintura, edição e produtividade para o Q4OS 32-bit</p>
+        <button id="btn-tema" onclick="mudarTema()">🌙 Ativar Modo Escuro</button>
     </header>
 
     <nav>
@@ -63,7 +64,8 @@
     </main>
 
     <footer>
-		Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)
+		<p>Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)</p>
+		<p id="info-visita"></p>
 	</footer>
 	
 	<script>
@@ -71,5 +73,6 @@
 			navigator.serviceWorker.register('sw.js');
 		}
 	</script>
+	<script src="script.js"></script>
 </body>
 </html>

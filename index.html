@@ -32,7 +32,8 @@
 	<header>
         <h1>Q4OS 32-Bit</h1>
         <p>Velocidade, estabilidade e ambiente clássico para dar vida nova a PCs antigos</p>
-    </header>
+		<button id="btn-tema" onclick="mudarTema()">🌙 Ativar Modo Escuro</button>
+	</header>
 
 	<nav>
 		<a href="index.html" class="ativo">O Sistema</a>
@@ -85,6 +86,14 @@
                 </tbody>
             </table>
             
+            <div class="caixa-interativa">
+				<h3>Teste seu Computador Antigo</h3>
+				<p>Digite quanta memória RAM (em MB) o seu PC tem (ex: 256, 512, 1024):</p>
+				<input type="number" id="campo-ram" placeholder="Ex: 512">
+				<button onclick="verificarRam()">Verificar Compatibilidade</button>
+				<p id="resultado-ram"></p>
+			</div>
+            
             <h2>Perfis de Instalação Inteligentes (Desktop Profiler)</h2>
 			<p>Uma das ferramentas exclusivas mais práticas do Q4OS é o <strong>Desktop Profiler</strong>. Logo após a instalação, ele permite escolher com um clique como você quer configurar o computador:</p>
 
@@ -134,5 +143,6 @@
 			navigator.serviceWorker.register('sw.js');
 		}
 	</script>
+	<script src="script.js"></script>
 </body>
 </html>

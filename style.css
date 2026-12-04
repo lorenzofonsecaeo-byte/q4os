@@ -239,3 +239,126 @@ li > a {
 li > a:hover {
 	text-decoration: underline;
 }
+
+/* 11. Modo Escuro (Ativado via JavaScript) */
+body.modo-escuro main {
+    background-color: #1e293b;
+    color: #f1f5f9;
+}
+
+body.modo-escuro main h2 {
+    color: #e0f2fe;
+    background-image: linear-gradient(to right, #0f172a, transparent);
+}
+
+body.modo-escuro aside {
+    background-color: #0f172a;
+    color: #e0f2fe;
+}
+
+body.modo-escuro tbody > tr:nth-child(even) {
+    background-color: #334155;
+}
+
+/* Estilo do botão interativo */
+button#btn-tema {
+    background-color: var(--cor-clara);
+    color: var(--cor-fundo);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button#btn-tema:hover {
+    background-color: white;
+}
+
+body.modo-escuro li > a {
+	color: var(--cor-clara); 
+}
+
+/* 12. Caixa Interativa de Teste de RAM */
+div.caixa-interativa {
+    background-color: var(--cor-clara);
+    border: 2px solid var(--cor-primaria);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0px;
+}
+
+div.caixa-interativa p {
+    text-indent: 0px;
+    margin-bottom: 10px;
+}
+
+div.caixa-interativa input {
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    width: 150px;
+}
+
+div.caixa-interativa button {
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+p#resultado-ram {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+body.modo-escuro div.caixa-interativa {
+    background-color: #0f172a;
+}
+
+/* 13. Barra de Busca da Tabela */
+div.barra-busca {
+    max-width: 650px;
+    margin: 15px auto 0px auto;
+}
+
+div.barra-busca input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+body.modo-escuro div.barra-busca input {
+    background-color: #0f172a;
+    color: white;
+}
+
+/* 14. Botão Copiar Comando */
+button.btn-copiar {
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+button.btn-copiar:hover {
+    background-color: var(--cor-fundo);
+}
+
+/* 15. Saudação e Contador de Visitas no Rodapé */
+p#info-visita {
+    margin-top: 8px;
+    color: var(--cor-clara);
+    font-size: 0.95em;
+}
