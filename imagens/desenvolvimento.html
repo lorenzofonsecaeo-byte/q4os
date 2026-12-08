@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programação - Q4OS 32-Bit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+	<meta name="theme-color" content="#1d4ed8">
+	<link rel="shortcut icon" href="imagens/favicon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h1>Programação no Q4OS</h1>
+        <p>Como transformar um computador 32-bit em uma estação leve de desenvolvimento</p>
+        <button id="btn-tema" onclick="mudarTema()">🌙 Ativar Modo Escuro</button>
+    </header>
+
+    <nav>
+        <a href="index.html">O Sistema</a>
+        <a href="programas.html">Programas e Arte</a>
+        <a href="jogos.html">Jogos 32-Bit</a>
+        <a href="desenvolvimento.html" class="ativo">Programação</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>O Geany: Leve, Rápido e Completo</h2>
+            <p>Para programar em computadores com poucos recursos, editores pesados modernos podem travar o sistema. É aí que brilha o <strong>Geany</strong>: uma IDE leve escrita em GTK que abre instantaneamente, destaca a sintaxe de dezenas de linguagens e consome pouquíssima memória RAM.</p>
+
+            <p>No Q4OS 32-bit, o Geany é perfeito para estudar desenvolvimento web (HTML5, CSS3 e JavaScript), além de suportar linguagens como Python, C, C++ e PHP com terminal integrado na parte inferior da janela.</p>
+
+            <figure class="foto-legenda">
+                <img src="imagens/geany-codigo.png" alt="Tela do editor Geany editando HTML e CSS">
+                <figcaption>Editor Geany rodando no Q4OS: simplicidade e velocidade para escrever código.</figcaption>
+            </figure>
+
+            <h2>Atalhos Úteis no Geany</h2>
+            <p>Dominar os atalhos do teclado acelera muito a criação de páginas e códigos. Veja os principais comandos para usar no dia a dia:</p>
+		
+		<div class="tabela-responsiva">
+            <table>
+                <caption>Atalhos Essenciais do Geany</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Teclas</th>
+                        <th scope="col">Ação no Editor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Ctrl + S</strong></td>
+                        <td>Salva o arquivo atual rapidamente</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + N</strong></td>
+                        <td>Cria uma nova aba de arquivo em branco</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + D</strong></td>
+                        <td>Duplica a linha atual onde está o cursor</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ctrl + E</strong></td>
+                        <td>Comenta ou descomenta uma linha de código</td>
+                    </tr>
+                    <tr>
+                        <td><strong>F5</strong></td>
+                        <td>Executa ou abre o arquivo (quando configurado)</td>
+                    </tr>
+                </tbody>
+            </table>
+		</div>
+		
+			<h2>O Fluxo de Trabalho: Geany + Navegador</h2>
+			<p>Uma das grandes vantagens de aprender <strong>HTML5 e CSS3</strong> no Q4OS é que todo o ambiente roda 100% offline e instantaneamente. Basta manter o <strong>Geany</strong> aberto de um lado da tela e o navegador do outro:</p>
+	
+			<p>Você edita o código no Geany, aperta <code>Ctrl + S</code> para salvar, alterna para o navegador e aperta <code>F5</code> para ver a mudança na hora. Esse ciclo rápido torna o aprendizado muito mais produtivo em qualquer hardware.</p>
+
+			<h2>Comandos Essenciais no Terminal (Konsole)</h2>
+			<p>Como o Q4OS é baseado no Debian estável, você pode gerenciar todo o sistema e instalar ferramentas de programação usando comandos simples no terminal <strong>Konsole</strong>:</p>
+
+			<ul>
+				<li>
+					<code>sudo apt update</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt update', this)">Copiar</button>
+					— Atualiza a lista de pacotes disponíveis nos repositórios.
+				</li>
+				<li>
+					<code>sudo apt upgrade</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt upgrade', this)">Copiar</button>
+					— Instala as atualizações de segurança e melhorias do sistema.
+				</li>
+				<li>
+					<code>sudo apt install geany</code> 
+					<button class="btn-copiar" onclick="copiarComando('sudo apt install geany', this)">Copiar</button>
+					— Instala o editor Geany diretamente pelo terminal.
+				</li>
+				<li>
+					<code>free -h</code> 
+					<button class="btn-copiar" onclick="copiarComando('free -h', this)">Copiar</button>
+					— Mostra quanta memória RAM livre e em uso o Q4OS está consumindo no momento.
+				</li>
+			</ul>
+		
+            <aside>
+                <h3>Ferramentas Extras para Programadores no Q4OS</h3>
+                <p>Além do Geany, você pode usar outros recursos nativos e leves do sistema:</p>
+                <ul>
+                    <li><strong>Konsole:</strong> Terminal poderoso para comandos Linux e Git</li>
+                    <li><strong>Git:</strong> Controle de versão para enviar sites ao GitHub</li>
+                    <li><strong>Python 3:</strong> Já vem instalado para treinar lógica</li>
+                    <li><strong>Navegadores Leves:</strong> Para testar páginas com F5</li>
+                </ul>
+            </aside>
+        </article>
+    </main>
+
+    <footer>
+		<p>Criado por <a href="https://github.com/lorenzofonsecaeo-byte" target="blank">Lorenzo Fonseca</a> no Geany (melhor editor de texto para Q4OS 32Bit)</p>
+		<p id="info-visita"></p>
+	</footer>
+	
+	<script>
+		if ('serviceWorker' in navigator) {
+			navigator.serviceWorker.register('sw.js');
+		}
+	</script>
+	<script src="script.js"></script>
+</body>
+</html>
